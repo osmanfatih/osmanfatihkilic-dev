@@ -2,36 +2,28 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { site } from "@/lib/site";
 
 export default function Nav() {
   const path = usePathname();
+  const onCv = path === "/cv";
 
   return (
-    <nav className="flex items-center justify-between py-8 border-b border-stone-200">
-      <Link
-        href="/"
-        className="text-sm font-medium text-stone-900 hover:text-stone-500 transition-colors duration-200"
-      >
-        Osman Fatih Kilic
-      </Link>
-      <div className="flex gap-6 text-sm">
-        <Link
-          href="/"
-          className={`transition-colors duration-200 ${
-            path === "/" ? "text-stone-900 font-medium" : "text-stone-400 hover:text-stone-700"
-          }`}
-        >
+    <header className="masthead">
+      <p>
+        <Link href="/" className="masthead-name">
+          {site.name}
+        </Link>
+        <span className="masthead-role">{site.role}</span>
+      </p>
+      <nav>
+        <Link href="/" aria-current={path === "/" ? "page" : undefined} data-active={!onCv}>
+          Writing
+        </Link>
+        <Link href="/cv" aria-current={onCv ? "page" : undefined} data-active={onCv}>
           CV
         </Link>
-        <Link
-          href="/blog"
-          className={`transition-colors duration-200 ${
-            path.startsWith("/blog") ? "text-stone-900 font-medium" : "text-stone-400 hover:text-stone-700"
-          }`}
-        >
-          Blog
-        </Link>
-      </div>
-    </nav>
+      </nav>
+    </header>
   );
 }
