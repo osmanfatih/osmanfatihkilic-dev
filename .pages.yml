@@ -1,0 +1,75 @@
+# Editor setup for https://app.pagescms.org
+media:
+  input: public/uploads
+  output: /uploads
+
+content:
+  - name: diary
+    label: Diary
+    type: collection
+    path: posts/diary
+    filename: "{date}-{hour}{minute}.md"
+    create:
+      label: New diary entry
+    view:
+      fields: [date, title, draft]
+      primary: date
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: date
+        label: Date
+        type: date
+        required: true
+        description: Between midnight and 3 a.m. in Istanbul this starts on the day before.
+      - name: title
+        label: Title
+        type: string
+        description: Optional. Without one, lists show the first line.
+      - name: body
+        label: Entry
+        type: rich-text
+      - name: draft
+        label: Draft
+        type: boolean
+        default: false
+        description: Keeps the entry off the site. It can still be read on GitHub while the repository is public.
+
+  - name: essays
+    label: Essays
+    type: collection
+    path: posts/essays
+    filename: "{title}.md"
+    create:
+      label: New essay
+    view:
+      fields: [title, date, draft]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+      - name: description
+        label: Summary
+        type: text
+        description: One or two sentences, shown in the list of writing and in link previews.
+      - name: body
+        label: Essay
+        type: rich-text
+        description: For maths, switch to Source and write $x$ inline or $$x$$ on its own lines.
+      - name: draft
+        label: Draft
+        type: boolean
+        default: false
+        description: Keeps the essay off the site. It can still be read on GitHub while the repository is public.

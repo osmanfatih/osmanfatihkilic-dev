@@ -1,12 +1,10 @@
 import type { NextConfig } from "next";
-import createMDX from "@next/mdx";
-
-const withMDX = createMDX({
-  extension: /\.mdx?$/,
-});
 
 const nextConfig: NextConfig = {
-  pageExtensions: ["js", "jsx", "ts", "tsx", "md", "mdx"],
+  // All writing is listed on the homepage; keep old /blog links working.
+  async redirects() {
+    return [{ source: "/blog", destination: "/", permanent: false }];
+  },
 };
 
-export default withMDX(nextConfig);
+export default nextConfig;
