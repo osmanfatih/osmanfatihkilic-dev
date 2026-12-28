@@ -24,6 +24,7 @@
     "unified": "^11.0.5"
   },
   "devDependencies": {
+    "@fontsource/literata": "^6.0.1",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",

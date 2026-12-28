@@ -1,0 +1,175 @@
+<!doctype html>
+<!-- Source of public/cv.pdf. To update: npm install, open this file in Chrome, Print, Save as PDF (headers and footers off). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Osman Fatih Kilic, CV</title>
+<link href="../node_modules/@fontsource/literata/400.css" rel="stylesheet">
+<link href="../node_modules/@fontsource/literata/500.css" rel="stylesheet">
+<link href="../node_modules/@fontsource/literata/600.css" rel="stylesheet">
+<style>
+  @page {
+    size: A4;
+    margin: 16mm 18mm 17mm;
+    @bottom-right { content: counter(page) " / " counter(pages); font: 8pt Literata, serif; color: #465a67; }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font: 9.4pt/1.42 Literata, Georgia, serif; color: #1c2b36; }
+  a { color: inherit; text-decoration: none; }
+  header { margin-bottom: 6mm; }
+  h1 { font-size: 23pt; font-weight: 500; letter-spacing: -0.015em; line-height: 1.15; }
+  .role { font-size: 11.5pt; color: #1f5673; margin-top: 1mm; }
+  .contact { display: flex; flex-wrap: wrap; gap: 0 6mm; color: #465a67; margin-top: 2mm; }
+  h2 { font-size: 12.5pt; font-weight: 600; color: #1f5673; margin: 5.5mm 0 2mm; break-after: avoid; }
+  .item { break-inside: avoid; margin-bottom: 3.2mm; }
+  .line { display: flex; justify-content: space-between; gap: 6mm; }
+  .line span { color: #465a67; white-space: nowrap; }
+  h3 { font-size: 9.8pt; font-weight: 600; }
+  ul { padding-left: 4mm; margin-top: 0.6mm; }
+  li { margin-bottom: 0.4mm; break-inside: avoid; }
+  .item ul { list-style: none; }
+  .item li { position: relative; }
+  .item li::before { content: ""; position: absolute; left: -3.4mm; top: 0.55em; width: 1.1mm; height: 1.1mm; border-radius: 50%; background: #7d919d; }
+  dl { display: grid; grid-template-columns: 38mm 1fr; gap: 0.8mm 4mm; break-inside: avoid; }
+  dt { font-weight: 600; }
+  .new-page { break-before: page; margin-top: 0; }
+  .papers { list-style: none; padding: 0; }
+  .papers li { margin-bottom: 1.7mm; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Osman Fatih Kilic</h1>
+  <p class="role">Principal Data Scientist, Agentic AI</p>
+  <p class="contact">
+    <span>Istanbul, Türkiye</span>
+    <a href="mailto:osmanfatihkilic@gmail.com">osmanfatihkilic@gmail.com</a>
+    <a href="https://www.osmanfatihkilic.dev">osmanfatihkilic.dev</a>
+    <a href="https://linkedin.com/in/osmanfatihkilic">linkedin.com/in/osmanfatihkilic</a>
+    <a href="https://github.com/osmanfatih">github.com/osmanfatih</a>
+  </p>
+</header>
+
+<h2>Experience</h2>
+<div class="item">
+  <div class="line"><h3>ING Hubs Türkiye</h3><span>Istanbul, Türkiye</span></div>
+  <div class="line"><p>Principal Data Scientist</p><span>2026–Present</span></div>
+  <ul><li>Working on agentic AI.</li></ul>
+</div>
+<div class="item">
+  <div class="line"><h3>Just Appraised</h3><span>Remote/Hybrid</span></div>
+  <div class="line"><p>ML Engineer Team Lead</p><span>2026</span></div>
+  <ul>
+    <li>Led the engineering efforts for AI-based automation of appraisal district workflows.</li>
+    <li>Architected scalable solutions for entity extraction and search ranking.</li>
+    <li>Spearheaded initiatives that reduced overall data extraction costs by 44% through strategic model optimization and automation.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="line"><h3>Just Appraised</h3><span>Remote/Hybrid</span></div>
+  <div class="line"><p>Senior ML Engineer II</p><span>2025–2026</span></div>
+  <ul>
+    <li>Led the adoption of Generative AI, specifically working on zero-shot/few-shot learning and prompt engineering with LLMs.</li>
+    <li>Designed pipelines for structured data extraction from complex, unstructured real estate documents.</li>
+    <li>Mentored junior engineers and established best practices for prompt evaluation and versioning.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="line"><h3>Just Appraised</h3><span>Remote/Hybrid</span></div>
+  <div class="line"><p>Senior ML Engineer</p><span>2022–2025</span></div>
+  <ul>
+    <li>Owned the full ML lifecycle including data preparation, model development, deployment, monitoring, and maintenance.</li>
+    <li>Implemented robust CI/CD pipelines for ML models, ensuring high availability and performance in production.</li>
+    <li>Optimized classification algorithms to handle increasing data volumes from diverse appraisal districts.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="line"><h3>Just Appraised</h3><span>Remote/Hybrid</span></div>
+  <div class="line"><p>ML Engineer</p><span>2021–2022</span></div>
+  <ul>
+    <li>Developed initial AI-based entity extraction and classification modules.</li>
+    <li>Built search and ranking solutions to process raw text documents, automating previously manual business workflows.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="line"><h3>Yapi Kredi Technology</h3><span>Istanbul, Türkiye</span></div>
+  <div class="line"><p>Junior ML Engineer</p><span>2019–2021</span></div>
+  <ul>
+    <li>Chatbot development: developed the NLP engine for the company’s Turkish chatbot platform. Designed 9 dialogue act classes and trained a Self-Attentive Bi-LSTM classifier achieving a 0.90 weighted F1-score on a custom annotated corpus of 5,020 sentences.</li>
+    <li>Intent detection: built a large-scale intent detection system (148 intents) using ELMo (trained on Turkish corpora) and BERTurk, significantly boosting classification performance over baseline models.</li>
+    <li>Semantic search: created a semantic search engine and alert system for banking documents to automate information retrieval.</li>
+    <li>Reduced the human load of chatbot systems by 80% with the deployed solutions.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="line"><h3>CognitiveScale</h3><span>Austin, TX</span></div>
+  <div class="line"><p>Intern ML Engineer</p><span>Summer 2018</span></div>
+  <ul>
+    <li>Developed unsupervised NLP classification and supervised ML ensemble models for document classification (Morgan Stanley).</li>
+    <li>Developed PoCs that resulted in a contract from Morgan Stanley for the company.</li>
+    <li>Implemented Factorization Machine-based interpretable recommendation engine solutions.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="line"><h3>University of Texas at Austin</h3><span>Austin, TX</span></div>
+  <div class="line"><p>Research Assistant, advised by Prof. Haris Vikalo</p><span>2017–2018</span></div>
+  <ul>
+    <li>Developed Team-Optimal Distributed Estimation algorithms for dynamic parameters (random walk models) over networks with communication constraints.</li>
+    <li>Designed diffusion strategies for time-stamped observations to achieve near-optimal performance in synchronous connected systems.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="line"><h3>Bilkent University</h3><span>Ankara, Türkiye</span></div>
+  <div class="line"><p>Research Assistant, advised by Prof. Suleyman S. Kozat</p><span>2015–2017</span></div>
+  <ul>
+    <li>Developed Adaptive Hierarchical Space Partitioning algorithms for online classification that scale linearly with feature dimension, suitable for high-dimensional Big Data applications.</li>
+    <li>Created computationally efficient Mixture of Experts methods for signal processing, resulting in multiple publications and patents.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="line"><h3>Turkish Aerospace Industries (TAI)</h3><span>Ankara, Türkiye</span></div>
+  <div class="line"><p>Industry Co-op</p><span>2014–2015</span></div>
+  <ul>
+    <li>Developed a Visual Guidance System for Satellite Rendezvous. Delivered a 3D position and orientation estimation algorithm in real time from a stereo camera by integrating SURF points tracking with Kalman filtering and optimal rigid body transformation methods.</li>
+  </ul>
+</div>
+
+<h2>Education</h2>
+<div class="item">
+  <div class="line"><h3>Bilkent University</h3><span>Ankara, Türkiye</span></div>
+  <div class="line"><p>M.S., Electrical Engineering, GPA: 3.57/4.0</p><span>2015–2017</span></div>
+  <div class="line"><p>B.S., Electrical Engineering, GPA: 3.85/4.0</p><span>2011–2015</span></div>
+</div>
+
+<h2>Technical skills</h2>
+<dl>
+  <dt>Languages</dt><dd>Python, SQL, Bash</dd>
+  <dt>ML and deep learning</dt><dd>PyTorch, TensorFlow, Scikit-Learn, XGBoost, Pandas, NumPy, SciPy</dd>
+  <dt>GenAI and NLP</dt><dd>OpenAI API, Hugging Face (Transformers, PEFT/LoRA), LangChain, LlamaIndex, FAISS, Pinecone</dd>
+  <dt>MLOps and cloud</dt><dd>Docker, Apache Airflow, MLflow, Azure AI, AWS, Git, CI/CD</dd>
+  <dt>Deployment and data</dt><dd>FastAPI, Flask, Elasticsearch, PostgreSQL</dd>
+</dl>
+
+<h2>Awards and honors</h2>
+<dl>
+  <dt>2017</dt><dd>Research Fellowship, University of Texas at Austin</dd>
+  <dt>2016</dt><dd>IEEE Best Student Paper Award, SIU Conference</dd>
+  <dt>2011–2015</dt><dd>High Honor Student, Bilkent University</dd>
+  <dt>2011–2015</dt><dd>Comprehensive Scholarship, Bilkent University</dd>
+</dl>
+
+<h2 class="new-page">Selected publications</h2>
+<ul class="papers">
+  <li>O. F. Kilic, E. B. Dundar, Y. Manav, T. Cekic, and O. Deniz, “Conversation Management in Task-Oriented Turkish Dialogue Agents with Dialogue Act Classification,” International Conference on Knowledge Discovery and Information Retrieval, 2020.</li>
+  <li>E. B. Dundar, O. F. Kilic, T. Cekic, Y. Manav, and O. Deniz, “Large Scale Intent Detection in Turkish Short Sentences with Contextual Word Embeddings,” International Conference on Knowledge Discovery and Information Retrieval, 2020.</li>
+  <li>T. Cekic, Y. Manav, E. B. Dundar, O. F. Kilic, O. Deniz and S. Arslan, “Domain-Independent, Task-Oriented Chatbot Creation and Conversation Policy Management Framework,” Workshop on Hybrid Intelligence for Natural Language Processing Tasks, 2020.</li>
+  <li>O. F. Kilic, A. Hasemi, and H. Vikalo, “Near-Optimal Distributed Estimation for a Network of Sensing Units Operating Under Communication Constraints,” Conference on Decision and Control, 2018.</li>
+  <li>O. F. Kilic, M. O. Sayin, and S. S. Kozat, “Team-Optimal Online Estimation of Dynamic Parameters over Distributed Networks,” Signal Processing, 2018.</li>
+  <li>I. Utlu, O. F. Kilic, and S. S. Kozat, “Resource-Aware Event Triggered Distributed Estimation Over Adaptive Networks,” Digital Signal Processing, 2017.</li>
+  <li>O. F. Kilic, M. O. Sayin, I. Delibalta, and S. S. Kozat, “An Efficient Mixture of Experts Method for Big Data Applications,” IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2017.</li>
+  <li>O. F. Kilic, M. O. Sayin, I. Delibalta, and S. S. Kozat, “Computationally Highly Efficient Mixture of Adaptive Filters,” Signal, Image and Video Processing, 2016.</li>
+  <li>O. F. Kilic, N. D. Vanli, H. Ozkan, I. Delibalta, and S. S. Kozat, “Adaptive Hierarchical Space Partitioning for Online Classification,” European Signal Processing Conference (EUSIPCO), 2016.</li>
+  <li>H. Yildiz, M. Poyraz, O. F. Kilic, et al. “Visual Guidance System for Satellite Rendezvous Applications,” Recent Advances in Space Technologies (RAST), 2015.</li>
+</ul>
+</body>
+</html>

@@ -19,7 +19,10 @@ Essays support maths (`$x$`, or `$$x$$` for a displayed equation), code blocks, 
 
 ## Editing the CV
 
-The page is `app/cv/page.tsx` and the download is `public/cv.pdf`. Update both.
+Update both of these:
+
+- The web page: `app/cv/page.tsx`.
+- The download, `public/cv.pdf`: edit `cv/cv.html`, open it in Chrome after `npm install`, then Print, Save as PDF with headers and footers off.
 
 ## Running locally
 
